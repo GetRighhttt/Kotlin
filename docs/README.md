@@ -1,8 +1,7 @@
 # Reference notes
 
 These notes grew alongside the examples while I learned Kotlin over several years.
-They have now been reviewed for this cleanup. Earlier explanations and experiments
-remain in [Git history](learning-history.md).
+Earlier explanations and experiments remain in [Git history](learning-history.md).
 
 ## Start here
 
@@ -27,7 +26,7 @@ remain in [Git history](learning-history.md).
 ## Property accessors
 
 The [backing field example](../src/main/kotlin/androidconcepts/BackingField.kt)
-shows field inside a validating setter. The
+shows `field` inside a validating setter. The
 [backing property example](../src/main/kotlin/androidconcepts/BackingProperty.kt)
 shows private storage and a live read-only view. Both are plain Kotlin examples,
 although these patterns are also useful in Android.

@@ -1,12 +1,11 @@
 # Kotlin reference and learning notes
 
-A collection of Kotlin examples and notes I built over years while teaching myself
-and returning to the language. I made this repo to remember syntax; the
+A collection of Kotlin examples and notes I built over several years while teaching
+myself the language. I made this repo to remember syntax; the
 [learning history](docs/learning-history.md) shows how my understanding developed.
 
-Kotlin is a programming language used for Android apps and other software. These
-are small console examples: they print results in a terminal, and some ask for
-input. You can run them before learning the syntax.
+These are small console examples: they print results in a terminal, and some ask
+for input. Run an example to see what it does, then read the code.
 
 ## Run your first example
 
@@ -27,7 +26,7 @@ emulator to configure for these console examples.
 
 ### Terminal
 
-Install a JDK 21 and check that `java -version` reports version 21. From the
+Install JDK 21 and check that `java -version` reports version 21. From the
 repository folder, run:
 
 ```sh
@@ -93,14 +92,13 @@ has comments describing its behavior and expected results.
 | Value classes | [Value class examples](src/main/kotlin/advancedkotlin/valuecl/) |
 | Android-related concepts | [Backing fields and properties](src/main/kotlin/androidconcepts/) |
 
-
 The [reference notes](docs/README.md) explain the topics in more detail.
 My earlier experiments and explanations remain in Git history.
 
 ## Build configuration
 
-The project uses **Kotlin 2.4.21**, **Gradle 9.7.0**, and a **JDK 21 toolchain**.
-Kotlin language/API level is **2.4**. JVM target **1.8** describes the generated
+The project uses Kotlin 2.4.21, Gradle 9.7.0, and a JDK 21 toolchain.
+Kotlin language/API level is 2.4. JVM target 1.8 describes the generated
 example bytecode; use JDK 21 to run this build and its tests.
 
 `build.gradle.kts` owns compiler settings, dependencies, tests, and run tasks.
