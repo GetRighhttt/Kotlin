@@ -1,5 +1,7 @@
 # Kotlin reference and learning notes
 
+![Kotlin reference title with orange and violet paper shapes inside curly brackets](docs/readme-header.jpg)
+
 A collection of Kotlin examples and notes I built over several years while teaching
 myself the language. I made this repo to remember syntax; the
 [learning history](docs/learning-history.md) shows how my understanding developed.
