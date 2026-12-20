@@ -26,14 +26,15 @@ fun main() {
     // It still has no setter. See BackingProperty.kt for property accessors.
 
     println("Now we're going to print some basic types:")
-    val myByteAge: Byte = 22 // Without the explicit type, 22 is inferred as Int.
-    val myNumber: Short = 325
-    val newAge = 34
-    val newLongNumber = 78L
-    val newFloatNumber = 3.0F
-    val newDoubleNumber = 3.5
-    val newCharacter = 'W'
-    val newString = "This is a new string."
+    val myByteAge: Byte = 22 // 8 bits Without the explicit type, 22 is inferred as Int.
+    val myNumber: Short = 325 // 16 bits
+    val newAge = 34 // 32 bits
+    val newLongNumber = 78L // 64 bits
+    val newFloatNumber = 3.0F // 32 bits
+    val newDoubleNumber = 3.5 // 64 bits
+    val newCharacter = 'W' // 16-bit
+    val newBoolean = true // 8 bits - a single byte
+    val newString = "This is a new string." // dynamic length
 
     // ::class.simpleName shows the Kotlin type name.
     println("$myByteAge type is: ${myByteAge::class.simpleName}") // Byte
@@ -44,6 +45,7 @@ fun main() {
     println("$newDoubleNumber type is: ${newDoubleNumber::class.simpleName}") // Double
     println("$newCharacter type is: ${newCharacter::class.simpleName}") // Char
     println("$newString type is: ${newString::class.simpleName}") // String
+    println("$newBoolean type is: ${newBoolean::class.simpleName}") // Boolean
 
     println("Now we're going to print some Unicode characters:")
     val registeredTrademark = '\u00ae'
